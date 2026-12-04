@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Marble Khata - मार्बल फैक्ट्री खाता",
+  "short_name": "Marble Khata",
+  "description": "मार्बल फैक्ट्री के लिए आसान ऑफलाइन पार्टी लेजर।",
+  "lang": "hi-IN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f3",
+  "theme_color": "#173f35",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
